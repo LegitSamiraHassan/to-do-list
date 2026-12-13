@@ -2,6 +2,9 @@
 
 A simple task manager built with HTML, CSS and JavaScript.
 
+## Live Link
+https://legitsamirahassan.github.io/to-do-list/
+
 ## Features
 - Add and delete tasks
 - Mark tasks as complete
